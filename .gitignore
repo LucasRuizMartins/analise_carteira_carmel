@@ -1,0 +1,28 @@
+# Arquivos compilados Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes Virtuais
+venv/
+env/
+ENV/
+
+# Build do PyInstaller
+build/
+dist/
+
+# IDEs e Editores
+.vscode/
+.idea/
+
+# Checkpoints do Jupyter Notebook
+.ipynb_checkpoints/
+
+# Arquivos gerados pelo sistema (dados em tempo real)
+global_cd.xlsx
+metadata.json
+
+# Arquivos do Sistema Operacional
+.DS_Store
+Thumbs.db

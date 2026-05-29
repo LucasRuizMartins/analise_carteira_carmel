@@ -1,0 +1,8 @@
+pandas
+numpy
+humanize
+pywin32
+openpyxl
+pyxlsb
+xlrd
+pyinstaller

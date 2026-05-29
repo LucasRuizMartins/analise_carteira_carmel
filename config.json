@@ -1,0 +1,63 @@
+{
+  "paths": {
+    "root_dir": "~/Carmel Capital/Arquivos - Documentos/00 - CARMEL ASSET",
+    "relatorio_diario": "01 - OPERACIONAL/CONTROLADORIA/01 - Relatorios Diarios/Relatorios Diarios",
+    "estoque": "01 - OPERACIONAL/CONTROLADORIA/Informacoes Gerenciais/Laminas",
+    "feriados": "01 - OPERACIONAL/TECNOLOGIA/FERIADOS E CDI UNIFICADO.xlsx"
+  },
+  "arquivo_gerencial": {
+    "ARIA": "ARIA FIDC.xlsb",
+    "ATIVOS": "ATIVOS FIDC.xlsb",
+    "AVANTI": "AVANTI FIDC.xlsb",
+    "BERM": "BERM FIDC.xlsb",
+    "CARMEL_II": "CARMEL II FIDC.xlsb",
+    "CARMEL_FIC": "CARMEL FIC DE FIDC.xlsb",
+    "CDC": "CDC EMPRESTIMOS FIDC.xlsb",
+    "COBUCCIO FIDC": "COBUCCIO FIDC.xlsb",
+    "COBUCCIO EMPRESTIMOS": "COBUCCIO EMPRESTIMOS FIDC.xlsb",
+    "COBUCCIO INSS": "COBUCCIO INSS.xlsb",
+    "COBUCCIO MASTER": "COBUCCIO MASTER FIDC.xlsb",
+    "DELTA": "DELTA FIM CP IE.xlsb",
+    "DIAMANTE": "DIAMANTE FIDC.xlsb",
+    "ENEL": "ENEL II FIDC.xlsb",
+    "FIDARA": "FIDARA FIDC.xlsb",
+    "GERAR": "GERAR CAPITAL FIDC.xlsb",
+    "GUAPORE": "GUAPORE FIDC.xlsb",
+    "HOUSI": "HOUSI FIDC.xlsb",
+    "INFRA": "INFRA PORTFOLIO I.xlsb",
+    "MERCANTIL": "MERCANTIL FIDC.xlsb",
+    "MJC": "MJC FIC FIM.xlsb",
+    "MOOVPAY": "MOOVPAY.xlsb",
+    "NUTRI": "NUTRI FIDC.xlsb",
+    "PORTO": "PORTO FINO FIM CP.xlsm",
+    "PORTUM": "PORTUM FIC DE FIM.xlsb",
+    "RESIDENCE": "RESIDENCE CLUB.xlsb",
+    "SB II": "SB MULTIESTRATEGIA II.xlsb",
+    "SB MULTESTRATEGIA": "SB CREDITO FIDC.xlsb",
+    "VIRTUS": "VIRTUS CAPITAL.xlsb",
+    "ZULU": "ZULU FIP.xlsb",
+    "CREDITOS_COLATERALIZADOS": "CREDITOS COLATERALIZADOS I FIDC.xlsb"
+  },
+  "laminas": {
+    "AVANTI": "Avanti FIDC",
+    "CARMEL FIC": "Carmel FIC FIDC",
+    "CARMEL II": "Carmel II FIDC",
+    "CDC": "CDC Empréstimos FIDC",
+    "COBUCCIO": "Cobuccio",
+    "FIDARA": "Fidara FIDC",
+    "GERAR": "Gerar FIDC",
+    "MJC": "MJC FIDC",
+    "MOOVPAY": "Moovpay/HISTORICO/ESTOQUE",
+    "RESIDENCE": "RESIDENCE",
+    "VIRTUS": "VIRTUS"
+  },
+  "destinatarios": [
+    "lucas@carmelcapital.com.br",
+    "marcelo@carmelcapital.com.br",
+    "chaia@carmelcapital.com.br",
+    "guaraci@carmelcapital.com.br",
+    "rogerio@carmelcapital.com.br",
+    "gustavo.silva@carmelcapital.com.br",
+    "ademir@carmelcapital.com.br"
+  ]
+}
